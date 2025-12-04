@@ -35,11 +35,7 @@ export default function Produtos() {
 
                     {
                         velas.map((b: Vela) => (
-                            <div className="card_produto">
-                                <h2>{b.nome}</h2>
-                                <img src={`http://localhost:3000/static/${b.imagens[0]}`} />
-                                <span>{b.preco}</span>
-                            </div>
+                         
                         ))
                     }
 
